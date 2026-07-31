@@ -1,0 +1,29 @@
+# Environment
+.env
+.env.local
+
+# Virtual environment
+.venv/
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary files created by app
+temp_*
+
+# Chroma DB (created at runtime)
+chroma_db/
+
+# Uploaded documents (created at runtime)
+uploaded_docs/
